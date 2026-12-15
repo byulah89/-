@@ -1,0 +1,239 @@
+/*폰트*/
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+
+
+@font-face {
+    font-family: 'Paperozi';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-1Thin.woff2') format('woff2');
+    font-weight: 100;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Paperozi';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-2ExtraLight.woff2') format('woff2');
+    font-weight: 200;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Paperozi';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-3Light.woff2') format('woff2');
+    font-weight: 300;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Paperozi';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-4Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Paperozi';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-5Medium.woff2') format('woff2');
+    font-weight: 500;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Paperozi';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2') format('woff2');
+    font-weight: 600;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Paperozi';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-7Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Paperozi';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-8ExtraBold.woff2') format('woff2');
+    font-weight: 800;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Paperozi';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-9Black.woff2') format('woff2');
+    font-weight: 900;
+    font-display: swap;
+}
+
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css');
+
+
+/*리셋*/
+* {
+    position: relative;
+    padding: 0;
+    margin: 0;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+    display: inline-flex;
+}
+
+li {
+    list-style: none;
+}
+
+img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/*글자관련*/
+body {
+    --portfolio-accent: #8F1D14;
+    --site-header-height: 80px;
+    font-family: 'Paperozi';
+    font-size: 14px;
+    background-color: #E6DEDD;
+}
+
+h1 {
+    font-family: "Playfair Display", serif;
+    font-size: 72px;
+    font-weight: 100;
+    color: #333333;
+}
+
+h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 48px;
+    font-weight: 100;
+    color: #333333;
+}
+
+h4 {
+    font-family: "Playfair Display", serif;
+    font-size: 32px;
+    font-weight: 300;
+    color: #333333;
+}
+
+h5 {
+    font-family: "Playfair Display", serif;
+    font-size: 20px;
+    font-weight: 100;
+    color: #8F1D14;
+}
+
+h6 {
+    font-size: 16px;
+    font-weight: 500;
+    opacity: 0.8;
+}
+
+p {
+    font-size: 14px;
+    line-height: 22px;
+    opacity: 0.6;
+}
+
+
+/*공통*/
+button,
+.btn {
+    padding: 10px 20px;
+    border: 1px solid #8F1D14;
+    border-radius: 40px;
+    cursor: pointer;
+    color: #8F1D14;
+}
+
+.text-box .btn-group .btn:hover {
+    background-color: #8F1D14;
+    color: white;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.container {}
+
+.section-title {}
+
+/*.section {
+    border: 1px solid #8F1D14;
+    box-sizing: border-box;
+}*/
+
+header {
+    width: 100%;
+    height: var(--site-header-height);
+    background-color: rgb(230,222,221);
+    color: #8F1D14;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 100px;
+    box-sizing: border-box;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    border-bottom: 1px solid #8F1D14;
+    height: 82px;
+
+}
+
+header .tab_menu {
+    display: flex;
+    gap: 20px;
+    color: #8F1D14;
+}
+
+
+/*팝업*/
+
+.pop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    width: 100%;
+    height: 100%;
+}
+
+.pop .bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.pop .cont {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%, 0);
+    width: 800px;
+    height: 100%;
+    overflow: auto;
+}
+
+.pop .cont img {
+    width: 100%;
+    display: block;
+}
+
+/*초기값*/
+.pop {
+    display: none;
+}
