@@ -4,10 +4,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Park SOHYUN PORTFOLIO</title>
+    <!--링크 보낼 때 사이트 이름-->
+    <title>ParkSoHyun's PORTFOLIO</title>
     <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/fullpage.js/dist/fullpage.min.css" />
     <link rel="stylesheet" href="index.css">
     <link rel="stylesheet" href="com.css">
+    <!--링크 보낼 때 썸네일-->
+    <meta property="og:image" content="https://github.com/byulah89/Portfolio/blob/main/ogimg.jpg">
 </head>
 
 <body>
@@ -531,6 +534,11 @@
             if (keepInPanel(down ? 1 : up ? -1 : 0)) event.stopPropagation();
         });
     });
+
+    $('.project_list').click(function () {
+        $('.project_name').toggle()
+    })
+
 
     /*풀페이지 부분*/
     var myFullpage = $('#fullpage').fullpage({
