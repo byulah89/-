@@ -14,7 +14,7 @@
 </head>
 
 <body>
-<header>
+    <header>
         <div class="logo">
             <h5><a href="#">PARK SO HYUN PORTFOLIO</a></h5>
         </div>
@@ -326,9 +326,9 @@
                 </div>
                 <h2>BEER BREWERY</h2>
                 <div class="text2">
-                    <p class="summary">기존 사이트의 풀사이즈 와이드 레이아웃을 탈피하고, 페이지의 양쪽 여백을 적절하게 사용하여
-                        이미지와 문구에 집중도를 높였으며, 사용자가 원하는 정보를 쉽게 확인하고 도달할 수 있도록
-                        이미지와 글을 적절하게 사용하여 ··· </p>
+                    <p class="summary">나만의 맥주를 만드는 브루어리의 웹서비스 사이트로<br>
+                        브루잉 맥주의 종류부터 제조과정, 이벤트 클래스 등의 정보와<br>
+                        예약서비스/문의 등의 서비스를 사용자에게 편리하게 제공합니다. </p>
                     <p class="tool">
                         HTML5 / CSS3 / JQUERY / Photoshop / Illustrator
                     </p>
@@ -515,17 +515,17 @@
 
         panel.addEventListener('wheel', (event) => {
             if (keepInPanel(event.deltaY)) event.stopPropagation();
-        }, { passive: true });
+        }, {passive: true});
 
         let touchStartY = 0;
         let touchStartScroll = 0;
         panel.addEventListener('touchstart', (event) => {
             touchStartY = event.touches[0].clientY;
             touchStartScroll = panel.scrollTop;
-        }, { passive: true });
+        }, {passive: true});
         panel.addEventListener('touchmove', (event) => {
             if (keepInPanel(touchStartY - event.touches[0].clientY, touchStartScroll)) event.stopPropagation();
-        }, { passive: true });
+        }, {passive: true});
 
         panel.addEventListener('keydown', (event) => {
             if (event.target !== panel) return;
@@ -549,7 +549,7 @@
             origin.item?.classList.remove('is-cover-visible');
         },
         afterLoad: function (a, b) {            //afterLoad는 특정 세션으로 스크롤 이동이 완료된 직후 라는 뜻
-            b.item.querySelector('.panel-scroll')?.focus({ preventScroll: true });
+            b.item.querySelector('.panel-scroll')?.focus({preventScroll: true});
             b.item.classList.toggle('is-cover-visible', b.item.classList.contains('section9'));
             if (b.index == 1) {           //휠 순번 1에 있을 때
                 넘버함수1(70, 3000)   //넘버함수 실행
@@ -566,53 +566,53 @@
     });
 
     function 넘버함수1(목표치, 동작시간) {
-        $('.color1').animate({ width: 목표치 + '%' }, 동작시간)
+        $('.color1').animate({width: 목표치 + '%'}, 동작시간)
         $('.num1').animate(
-            { val: 목표치 },
+            {val: 목표치},
             {
                 duration: 동작시간,
-                start: function () { $('.num1').text(0) },
-                step: function () { $('.num1').text(Math.floor(this.val)) },
-                complete: function () { $('.num1').text(목표치) },
+                start: function () {$('.num1').text(0)},
+                step: function () {$('.num1').text(Math.floor(this.val))},
+                complete: function () {$('.num1').text(목표치)},
             }
         )
     }
 
     function 넘버함수2(목표치, 동작시간) {
-        $('.color2').animate({ width: 목표치 + '%' }, 동작시간)
+        $('.color2').animate({width: 목표치 + '%'}, 동작시간)
         $('.num2').animate(
-            { val: 목표치 },
+            {val: 목표치},
             {
                 duration: 동작시간,
-                start: function () { $('.num2').text(0) },
-                step: function () { $('.num2').text(Math.floor(this.val)) },
-                complete: function () { $('.num2').text(목표치) },
+                start: function () {$('.num2').text(0)},
+                step: function () {$('.num2').text(Math.floor(this.val))},
+                complete: function () {$('.num2').text(목표치)},
             }
         )
     }
 
     function 넘버함수3(목표치, 동작시간) {
-        $('.color3').animate({ width: 목표치 + '%' }, 동작시간)
+        $('.color3').animate({width: 목표치 + '%'}, 동작시간)
         $('.num3').animate(
-            { val: 목표치 },
+            {val: 목표치},
             {
                 duration: 동작시간,
-                start: function () { $('.num3').text(0) },
-                step: function () { $('.num3').text(Math.floor(this.val)) },
-                complete: function () { $('.num3').text(목표치) },
+                start: function () {$('.num3').text(0)},
+                step: function () {$('.num3').text(Math.floor(this.val))},
+                complete: function () {$('.num3').text(목표치)},
             }
         )
     }
 
     function 넘버함수4(목표치, 동작시간) {
-        $('.color4').animate({ width: 목표치 + '%' }, 동작시간)
+        $('.color4').animate({width: 목표치 + '%'}, 동작시간)
         $('.num4').animate(
-            { val: 목표치 },
+            {val: 목표치},
             {
                 duration: 동작시간,
-                start: function () { $('.num4').text(0) },
-                step: function () { $('.num4').text(Math.floor(this.val)) },
-                complete: function () { $('.num4').text(목표치) },
+                start: function () {$('.num4').text(0)},
+                step: function () {$('.num4').text(Math.floor(this.val))},
+                complete: function () {$('.num4').text(목표치)},
             }
         )
     }
